@@ -1,0 +1,103 @@
+[02:22:06] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[02:22:08] [ServerMain/INFO]: Loaded 1585 recipes
+[02:22:08] [ServerMain/INFO]: Loaded 1688 advancements
+[02:22:08] [Server thread/INFO]: Starting minecraft server version 26.2
+[02:22:08] [Server thread/INFO]: Loading properties
+[02:22:08] [Server thread/INFO]: Default game type: SURVIVAL
+[02:22:08] [Server thread/INFO]: Generating keypair
+[02:22:09] [Server thread/INFO]: Starting Minecraft server on *:25565
+[02:22:09] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[02:22:09] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[02:22:09] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[02:22:09] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[02:22:09] [Server thread/INFO]: Preparing level "world"
+[02:22:09] [Server thread/INFO]: Loading 0 persistent chunks...
+[02:22:09] [Server thread/INFO]: Preparing spawn area: 100%
+[02:22:09] [Server thread/INFO]: Time elapsed: 17 ms
+[02:22:09] [Server thread/INFO]: Done (0.374s)! For help, type "help"
+[02:22:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[02:22:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[02:22:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[02:22:09] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[02:22:09] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[02:22:09] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[02:22:09] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[02:22:33] [Server thread/INFO]: skrolks[/10.59.202.107:56391] logged in with entity id 64 at (389.382840705482, 112.0, -334.9238536976273)
+[02:22:33] [Server thread/INFO]: skrolks joined the game
+[02:22:56] [Server thread/INFO]: LenzGOTY[/10.59.202.190:57384] logged in with entity id 222 at (404.03589903401223, 112.0, -317.1213643577846)
+[02:22:56] [Server thread/INFO]: LenzGOTY joined the game
+[02:28:35] [Server thread/INFO]: skrolks has made the advancement [The Parrots and the Bats]
+[02:35:22] [Server thread/INFO]: LenzGOTY has made the advancement [What a Deal!]
+[02:46:50] [Server thread/INFO]: skrolks lost connection: Timed out
+[02:46:50] [Server thread/INFO]: skrolks left the game
+[02:46:50] [Server thread/WARN]: handleDisconnection() called twice
+[02:51:24] [Server thread/INFO]: skrolks[/10.59.202.107:52172] logged in with entity id 6152 at (383.17993949797767, 121.00133597911214, -346.708807334493)
+[02:51:24] [Server thread/INFO]: skrolks joined the game
+[02:52:08] [Server thread/WARN]: skrolks moved too quickly! 6.243466986414944,-8.370694470625097,0.33461415243806414
+[02:52:35] [Server thread/WARN]: skrolks moved too quickly! -4.043889355966144,2.044812420399012,8.97513515914926
+[02:52:45] [Server thread/INFO]: [Not Secure] [Server] tmr
+[02:52:45] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[02:52:45] [Server thread/INFO]: <--[HERE]
+[02:52:55] [Server thread/INFO]: [Not Secure] [Server] me llevan la pc
+[02:52:55] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[02:52:55] [Server thread/INFO]: <--[HERE]
+[02:53:01] [Server thread/INFO]: [Not Secure] [Server] fuck
+[02:53:01] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[02:53:01] [Server thread/INFO]: <--[HERE]
+[02:53:04] [Server thread/INFO]: [Not Secure] [Server] aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[02:53:04] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[02:53:04] [Server thread/INFO]: <--[HERE]
+[02:53:08] [Server thread/INFO]: LenzGOTY lost connection: Disconnected
+[02:53:08] [Server thread/INFO]: LenzGOTY left the game
+[02:53:18] [Server thread/INFO]: [Not Secure] <skrolks> xdddd
+[02:53:32] [Server thread/INFO]: [Not Secure] [Server] vere como salgo de esto
+[02:53:32] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[02:53:32] [Server thread/INFO]: <--[HERE]
+[02:53:54] [Server thread/INFO]: [Not Secure] <skrolks> suerte muchcacho
+[02:54:50] [Server thread/WARN]: skrolks moved too quickly! 0.7262353783031017,-0.2046003784434305,10.232485406079604
+[02:57:25] [Server thread/INFO]: skrolks lost connection: Timed out
+[02:57:25] [Server thread/INFO]: skrolks left the game
+[02:57:45] [Server thread/INFO]: skrolks[/10.59.202.107:62118] logged in with entity id 7766 at (272.1908533663625, 87.00133597911214, -228.7185294315668)
+[02:57:45] [Server thread/INFO]: skrolks joined the game
+[03:00:22] [Server thread/INFO]: skrolks lost connection: Disconnected
+[03:00:22] [Server thread/INFO]: skrolks left the game
+[03:00:39] [Server thread/INFO]: skrolks[/10.59.202.107:62129] logged in with entity id 8572 at (372.50025921446894, 111.05770087700593, -318.745860510018)
+[03:00:39] [Server thread/INFO]: skrolks joined the game
+[03:09:24] [Server thread/INFO]: skrolks lost connection: Timed out
+[03:09:24] [Server thread/INFO]: skrolks left the game
+[03:10:05] [Server thread/INFO]: skrolks[/10.59.202.107:57473] logged in with entity id 10331 at (407.69999998807907, 116.0, -312.8682090606266)
+[03:10:05] [Server thread/INFO]: skrolks joined the game
+[03:10:35] [Server thread/INFO]: skrolks lost connection: Timed out
+[03:10:35] [Server thread/INFO]: skrolks left the game
+[03:10:58] [Server thread/INFO]: skrolks[/10.59.202.107:57481] logged in with entity id 10585 at (408.5457247942253, 121.0, -312.30000001192093)
+[03:10:58] [Server thread/INFO]: skrolks joined the game
+[03:20:29] [Server thread/INFO]: skrolks lost connection: Timed out
+[03:20:29] [Server thread/INFO]: skrolks left the game
+[03:21:03] [Server thread/INFO]: skrolks[/10.59.202.107:50953] logged in with entity id 12334 at (373.4114299204042, 115.0, -310.94308941478005)
+[03:21:03] [Server thread/INFO]: skrolks joined the game
+[03:21:48] [Server thread/INFO]: skrolks lost connection: Timed out
+[03:21:48] [Server thread/INFO]: skrolks left the game
+[03:22:18] [Server thread/INFO]: skrolks[/10.59.202.107:50963] logged in with entity id 12572 at (373.4114299204042, 115.0, -310.94308941478005)
+[03:22:18] [Server thread/INFO]: skrolks joined the game
+[03:23:03] [Server thread/INFO]: skrolks lost connection: Timed out
+[03:23:03] [Server thread/INFO]: skrolks left the game
+[03:23:45] [Server thread/INFO]: skrolks[/10.59.202.107:50969] logged in with entity id 12819 at (346.6837108601012, 115.0, -320.8822844637259)
+[03:23:45] [Server thread/INFO]: skrolks joined the game
+[03:27:46] [Server thread/INFO]: skrolks lost connection: Timed out
+[03:27:46] [Server thread/INFO]: skrolks left the game
+[03:28:17] [Server thread/INFO]: skrolks[/10.59.202.107:50992] logged in with entity id 13461 at (360.69915267741084, 110.875, -312.30000001192093)
+[03:28:17] [Server thread/INFO]: skrolks joined the game
+[03:46:34] [Server thread/INFO]: skrolks lost connection: Timed out
+[03:46:34] [Server thread/INFO]: skrolks left the game
+[03:46:53] [Server thread/INFO]: skrolks[/10.59.202.107:51061] logged in with entity id 16267 at (321.18420766676525, 120.24918707874468, -344.883774731015)
+[03:46:53] [Server thread/INFO]: skrolks joined the game
+[03:47:23] [Server thread/INFO]: skrolks lost connection: Timed out
+[03:47:23] [Server thread/INFO]: skrolks left the game
+[03:47:34] [Server thread/INFO]: skrolks[/10.59.202.107:51066] logged in with entity id 16496 at (279.0644498245757, 122.0, -339.0268531940381)
+[03:47:34] [Server thread/INFO]: skrolks joined the game
+[03:51:05] [Server thread/INFO]: skrolks lost connection: Timed out
+[03:51:05] [Server thread/INFO]: skrolks left the game
+[03:52:05] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[04:09:16] [Server thread/INFO]: [Not Secure] [Server] dfa
+[04:09:16] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[04:09:16] [Server thread/INFO]: <--[HERE]
